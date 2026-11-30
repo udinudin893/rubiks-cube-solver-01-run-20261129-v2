@@ -3,7 +3,7 @@
 - Competition: `rubiks-cube-solver-01-run-20261129` — "Build the best Rubik's Cube solver, 29 November 2026"
 - Account: @udinudin893 (make.fun) — entry/payout wallet `3D189efmGgTWxjh8QSpDaLuDsLjSBNMKopTteFyvcPyd`
 - Repository: https://github.com/udinudin893/rubiks-cube-solver-01-run-20261129-v2
-- Branch: `master` — commit: `af42fa87350fa60b994fdb5c8e931f3f9f47c9c1` (see `git log`; update this line if a later commit is submitted)
+- Branch: `master` — submit HEAD at submit time (code is identical across recent commits; record the submitted sha below)
 - Entry: `main.ts` at repo root (Node 22, stdlib only, no dependencies)
 
 ## Scores (kit's local grader, `--driver process`, practice set)
